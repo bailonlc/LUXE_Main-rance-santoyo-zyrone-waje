@@ -1,0 +1,300 @@
+{
+  "storeName": "LUXE Manila Gallery",
+  "tagline": "Curated authenticated designer bags in Metro Manila.",
+  "location": "Makati, Philippines",
+  "hero": {
+    "headline": "A quieter way to shop iconic handbags.",
+    "copy": "Browse a polished catalog of authenticated luxury pieces, compare condition notes, and view availability before booking a private appointment.",
+    "image": "images/Louis Vuitton x Takashi Murakami Monogramouflage Speedy 35 Duffle Handbag .jpg"
+  },
+  "categories": [
+    {
+      "id": "limited",
+      "name": "Limited Editions",
+      "description": "Rare drops, artist collaborations, and collector-led pieces."
+    },
+    {
+      "id": "daily",
+      "name": "Daily Icons",
+      "description": "Recognizable silhouettes made for everyday rotation."
+    },
+    {
+      "id": "evening",
+      "name": "Evening Edit",
+      "description": "Compact structured bags for dinners, events, and formal styling."
+    },
+    {
+      "id": "travel",
+      "name": "Travel Ready",
+      "description": "Roomier pieces with practical capacity and durable finishes."
+    }
+  ],
+  "featuredProducts": [
+    "lv-monogramouflage-speedy-35",
+    "prada-renylon-backpack",
+    "boy-chanel-handbag"
+  ],
+  "products": [
+    {
+      "id": "lv-monogramouflage-speedy-35",
+      "name": "Louis Vuitton x Takashi Murakami Monogramouflage Speedy 35",
+      "brand": "Louis Vuitton",
+      "category": "Limited Editions",
+      "price": 245000,
+      "currency": "PHP",
+      "condition": "Excellent",
+      "stockStatus": "Available",
+      "image": "images/Louis Vuitton x Takashi Murakami Monogramouflage Speedy 35 Duffle Handbag .jpg",
+      "gallery": [
+        "images/Louis Vuitton x Takashi Murakami Monogramouflage Speedy 35 Duffle Handbag .jpg",
+        "images/Louis Vuitton x Takashi Murakami Monogramouflage Speedy 35 Duffle Handbag-1.jpg",
+        "images/Louis Vuitton x Takashi Murakami Monogramouflage Speedy 35 Duffle Handbag-3.jpg"
+      ],
+      "description": "A collector-facing Speedy 35 with Monogramouflage canvas, top-handle structure, and a bold archival energy.",
+      "materials": ["Coated canvas", "Vachetta leather trim", "Gold-tone hardware"],
+      "dimensions": {
+        "width": "35 cm",
+        "height": "23 cm",
+        "depth": "18 cm"
+      },
+      "details": {
+        "origin": "France",
+        "included": "Dust bag and authenticity card",
+        "authentication": "Reviewed by in-house luxury authentication specialist",
+        "care": "Store stuffed and covered; avoid long exposure to direct sunlight."
+      }
+    },
+    {
+      "id": "lv-les-extraordinaires",
+      "name": "tite Vuitton Limited Edition Les Extraordinaires Handbag",
+      "brand": "Louis Vuitton",
+      "category": "Limited Editions",
+      "price": 318000,
+      "currency": "PHP",
+      "condition": "Very Good",
+      "stockStatus": "Reserved",
+      "image": "images/Louis Vuitton Limited Edition Les Extraordinaires Handbag-2.jpg",
+      "gallery": [
+        "images/Louis Vuitton Limited Edition Les Extraordinaires Handbag-2.jpg",
+        "images/Louis Vuitton Limited Edition Les Extraordinaires Handbag-3.jpg",
+        "images/Louis Vuitton Limited Edition Les Extraordinaires Handbag-6.jpg"
+      ],
+      "description": "A highly decorative limited edition piece with sculptural detail and statement evening appeal.",
+      "materials": ["Embellished leather", "Textile lining", "Polished hardware"],
+      "dimensions": {
+        "width": "26 cm",
+        "height": "19 cm",
+        "depth": "9 cm"
+      },
+      "details": {
+        "origin": "Italy",
+        "included": "Dust bag",
+        "authentication": "Serial and material review completed",
+        "care": "Keep embellishments away from abrasive surfaces."
+      }
+    },
+    {
+      "id": "prada-renylon-backpack",
+      "name": "Prada Medium Re-Nylon Backpack",
+      "brand": "Prada",
+      "category": "Travel Ready",
+      "price": 108500,
+      "currency": "PHP",
+      "condition": "Excellent",
+      "stockStatus": "Available",
+      "image": "images/Medium Re-Nylon Backpack.jpg",
+      "gallery": [
+        "images/Medium Re-Nylon Backpack.jpg",
+        "images/Medium Re-Nylon Backpack-1.jpg",
+        "images/Medium Re-Nylon Backpack-3.jpg"
+      ],
+      "description": "A polished utility backpack with Prada's recycled nylon finish, leather accents, and spacious everyday storage.",
+      "materials": ["Re-Nylon", "Saffiano leather trim", "Enamel triangle logo"],
+      "dimensions": {
+        "width": "28 cm",
+        "height": "32 cm",
+        "depth": "15 cm"
+      },
+      "details": {
+        "origin": "Italy",
+        "included": "Dust bag and care booklet",
+        "authentication": "Hardware, stitching, and logo plaque inspected",
+        "care": "Wipe nylon with a soft damp cloth and air dry."
+      }
+    },
+    {
+      "id": "prada-bonnie-mini",
+      "name": "Prada Bonnie Leather Mini Handbag",
+      "brand": "Prada",
+      "category": "Evening Edit",
+      "price": 87500,
+      "currency": "PHP",
+      "condition": "Like New",
+      "stockStatus": "Available",
+      "image": "images/Prada Bonnie leather mini handbag.jpg",
+      "gallery": [
+        "images/Prada Bonnie leather mini handbag.jpg",
+        "images/Prada Bonnie leather mini handbag-1.jpg",
+        "images/Prada Bonnie leather mini handbag-4.jpg"
+      ],
+      "description": "A compact leather mini bag with polished hardware and a sleek top-handle profile.",
+      "materials": ["Smooth leather", "Leather lining", "Metal hardware"],
+      "dimensions": {
+        "width": "19 cm",
+        "height": "13 cm",
+        "depth": "7 cm"
+      },
+      "details": {
+        "origin": "Italy",
+        "included": "Dust bag and detachable strap",
+        "authentication": "Logo, stitching, and leather grain inspected",
+        "care": "Use leather conditioner sparingly and store upright."
+      }
+    },
+    {
+      "id": "boy-chanel-handbag",
+      "name": "BOY CHANEL Handbag",
+      "brand": "Chanel",
+      "category": "Daily Icons",
+      "price": 265000,
+      "currency": "PHP",
+      "condition": "Excellent",
+      "stockStatus": "Available",
+      "image": "images/BOY CHANEL Handbag.jpg",
+      "gallery": [
+        "images/BOY CHANEL Handbag.jpg",
+        "images/BOY CHANEL Handbag-2.jpg",
+        "images/BOY CHANEL Handbag-3.jpg"
+      ],
+      "description": "A structured chain-strap handbag with the BOY line's strong frame, quilted body, and signature clasp.",
+      "materials": ["Quilted leather", "Fabric lining", "Aged metal hardware"],
+      "dimensions": {
+        "width": "25 cm",
+        "height": "15 cm",
+        "depth": "9 cm"
+      },
+      "details": {
+        "origin": "France",
+        "included": "Dust bag and card",
+        "authentication": "Serial, hardware, and construction reviewed",
+        "care": "Store chain inside the bag to avoid leather marks."
+      }
+    },
+    {
+      "id": "dior-cannage-calfskin",
+      "name": "Dior Black Flat Cannage Calfskin Bag",
+      "brand": "Dior",
+      "category": "Evening Edit",
+      "price": 138000,
+      "currency": "PHP",
+      "condition": "Very Good",
+      "stockStatus": "Available",
+      "image": "images/Black Flat Cannage Calfskin.jpg",
+      "gallery": [
+        "images/Black Flat Cannage Calfskin.jpg",
+        "images/Black Flat Cannage Calfskin-2.jpg",
+        "images/Black Flat Cannage Calfskin-3.jpg"
+      ],
+      "description": "A slim black calfskin piece with Cannage quilting, refined hardware, and an easy formal profile.",
+      "materials": ["Calfskin leather", "Textile lining", "Metal hardware"],
+      "dimensions": {
+        "width": "24 cm",
+        "height": "16 cm",
+        "depth": "5 cm"
+      },
+      "details": {
+        "origin": "Italy",
+        "included": "Dust bag",
+        "authentication": "Leather, stitching, and hardware inspected",
+        "care": "Avoid moisture and buff gently with a microfiber cloth."
+      }
+    },
+    {
+      "id": "dior-toujours-nano",
+      "name": "Dior Toujours Vertical Nano Tote Bag",
+      "brand": "Dior",
+      "category": "Daily Icons",
+      "price": 152000,
+      "currency": "PHP",
+      "condition": "Excellent",
+      "stockStatus": "Available",
+      "image": "images/Dior Toujours Vertical Nano Tote Bag.jpg",
+      "gallery": [
+        "images/Dior Toujours Vertical Nano Tote Bag.jpg",
+        "images/Dior Toujours Vertical Nano Tote Bag-2.jpg",
+        "images/Dior Toujours Vertical Nano Tote Bag-4.jpg"
+      ],
+      "description": "A small vertical tote with soft structure, refined proportions, and easy day-to-evening styling.",
+      "materials": ["Macrocannage leather", "Leather handles", "Metal logo charms"],
+      "dimensions": {
+        "width": "18 cm",
+        "height": "20 cm",
+        "depth": "8 cm"
+      },
+      "details": {
+        "origin": "Italy",
+        "included": "Dust bag and strap",
+        "authentication": "Logo charms, leather pattern, and interior label reviewed",
+        "care": "Keep away from denim transfer and store in its dust bag."
+      }
+    },
+    {
+      "id": "lv-diane-monogram",
+      "name": "Louis Vuitton Diane Monogram",
+      "brand": "Louis Vuitton",
+      "category": "Daily Icons",
+      "price": 128000,
+      "currency": "PHP",
+      "condition": "Excellent",
+      "stockStatus": "Low Stock",
+      "image": "images/Diane Monogram-2.jpg",
+      "gallery": [
+        "images/Diane Monogram-2.jpg",
+        "images/Diane Monogram-3.jpg",
+        "images/Diane Monogram-6.jpg"
+      ],
+      "description": "A modern monogram shoulder bag with balanced capacity, structured flap closure, and versatile straps.",
+      "materials": ["Monogram coated canvas", "Leather trim", "Microfiber lining"],
+      "dimensions": {
+        "width": "24 cm",
+        "height": "15 cm",
+        "depth": "9 cm"
+      },
+      "details": {
+        "origin": "France",
+        "included": "Dust bag and adjustable strap",
+        "authentication": "Date code, canvas alignment, and hardware reviewed",
+        "care": "Avoid overfilling to preserve the flap shape."
+      }
+    },
+    {
+      "id": "balenciaga-neo-cagole",
+      "name": "Balenciaga Neo Cagole Metallic",
+      "brand": "Balenciaga",
+      "category": "Evening Edit",
+      "price": 94500,
+      "currency": "PHP",
+      "condition": "Very Good",
+      "stockStatus": "Available",
+      "image": "images/Balenciaga-Neo Cagole Metallic.jpg",
+      "gallery": [
+        "images/Balenciaga-Neo Cagole Metallic.jpg",
+        "images/Balenciaga Neo Cagole Metallic-3.jpg",
+        "images/Balenciaga Neo Cagole Metallic-4.jpg"
+      ],
+      "description": "A metallic Neo Cagole with moto-inspired attitude, compact shape, and distinctive aged hardware.",
+      "materials": ["Metallic lambskin", "Cotton canvas lining", "Aged silver-tone hardware"],
+      "dimensions": {
+        "width": "25 cm",
+        "height": "16 cm",
+        "depth": "8 cm"
+      },
+      "details": {
+        "origin": "Italy",
+        "included": "Mirror pouch and dust bag",
+        "authentication": "Studs, zipper, logo stamp, and leather inspected",
+        "care": "Keep metallic finish away from rough surfaces."
+      }
+    }
+  ]
+}

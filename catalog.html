@@ -1,0 +1,49 @@
+<!DOCTYPE html>
+<html lang="en">
+<head>
+  <meta charset="UTF-8">
+  <meta name="viewport" content="width=device-width, initial-scale=1.0">
+  <title>LUXE Manila Gallery | Catalog</title>
+  <link rel="stylesheet" href="assets/css/styles.css">
+  <script src="assets/js/app.js" defer></script>
+</head>
+<body data-page="catalog">
+  <header class="site-header">
+    <a class="brand-mark" href="index.html" aria-label="LUXE Manila Gallery home">
+      <span class="brand-symbol">L</span>
+      <span>LUXE Manila</span>
+    </a>
+    <nav class="main-nav" aria-label="Primary navigation">
+      <a href="index.html">Home</a>
+      <a class="is-active" href="catalog.html">Catalog</a>
+      <a href="detail.html">Details</a>
+    </nav>
+  </header>
+
+  <main>
+    <section class="catalog-hero">
+      <p class="eyebrow">Live inventory</p>
+      <h1>Find the right piece by brand, category, or availability.</h1>
+    </section>
+
+    <section class="toolbar" aria-label="Catalog controls">
+      <label class="search-control">
+        <span>Search inventory</span>
+        <input data-search-input type="search" placeholder="Search by brand or item name">
+      </label>
+      <div class="filter-group" data-filter-group aria-label="Category filters"></div>
+    </section>
+
+    <section class="catalog-results">
+      <div class="results-summary" data-results-summary></div>
+      <div class="product-grid" data-catalog-grid></div>
+      <p class="empty-state" data-empty-state hidden>No items match your search.</p>
+    </section>
+  </main>
+
+  <footer class="site-footer">
+    <span data-footer-store>LUXE Manila Gallery</span>
+    <span>Search and filtering powered by Vanilla JavaScript</span>
+  </footer>
+</body>
+</html>
